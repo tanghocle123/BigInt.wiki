@@ -14,7 +14,7 @@ BigInt operator +(const BigInt& b) const;
 
 ```
 
-ab_comp compares the absolute values of two BigInt a and b, then return 
+[ab_comp](https://github.com/tanghocle123/BigInt_v2/wiki/ab_comp) compares the absolute values of two BigInt a and b, then return 
 
 - -1 if |a|<|b|
 - 0 if |a|==|b|
