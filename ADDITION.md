@@ -16,9 +16,9 @@ BigInt operator +(const BigInt& b) const;
 
 ab_comp compares the absolute values of two BigInt a and b, then return 
 
-- -1 if a<b
-- 0 if a==b
-- 1 if a>b
+- -1 if |a|<|b|
+- 0 if |a|==|b|
+- 1 if |a|>|b|
 
 IsSign checks if a has a_sign and b has b_sign as their signs.
 
