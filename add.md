@@ -5,4 +5,4 @@ BigInt add(const BigInt& a,const BigInt& b) const;
 ```
 is a subroutine for addition, specifically operator +.
 
-It takes two BigInt a and b, with |a|>=|b|
+It takes two BigInt a and b, with |a|>=|b| and returns a BigInt c, which is the sum of a and b
