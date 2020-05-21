@@ -20,7 +20,7 @@ BigInt operator +(const BigInt& b) const;
 - 0 if |a|==|b|
 - 1 if |a|>|b|
 
-IsSign checks if a has a_sign and b has b_sign as their signs.
+[IsSign](https://github.com/tanghocle123/BigInt_v2/wiki/IsSign) checks if a has a_sign and b has b_sign as their signs.
 
 minus() turns a positive number into a negative.
 
