@@ -10,3 +10,5 @@ inline BigInt& minus()
 turns a positive BigInt into a negative BigInt.
 
 In case the BigInt is negative already, it will carry out the operation anyway.
+
+Users can use this method because I didn't overload the operator -
