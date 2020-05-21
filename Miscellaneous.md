@@ -5,5 +5,5 @@
 - [IsPos()](https://github.com/tanghocle123/BigInt_v2/wiki/IsPos)
 - [IsNeg()](https://github.com/tanghocle123/BigInt_v2/wiki/IsNeg)
 - [IsSign()](https://github.com/tanghocle123/BigInt_v2/wiki/IsSign)
-- plus()
+- [plus()](https://github.com/tanghocle123/BigInt_v2/wiki/Plus)
 - minus()
