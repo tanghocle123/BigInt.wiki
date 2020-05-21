@@ -26,7 +26,7 @@ minus() turns a positive number into a negative.
 
 add and subtract works by having a and b, |a| >= |b| in their input.
 
-Using the value returned by ab_comp, and the sign of the two numbers, we decide whether to use add() or subtract() as subroutine for operator +.
+Using the value returned by ab_comp, and the sign of the two numbers, we decide whether to use add(),subtract() or minus() as subroutines for operator +.
 
 Below is a table for when to use add(), subtract() and minus().
 
