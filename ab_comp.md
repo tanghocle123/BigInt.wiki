@@ -54,4 +54,4 @@ After traversing through all the digits, if we still couldn't decide yet, that m
 Time complexity
 - Worst case: O(n), n is the length of a or b.
 - Best case: O(1).
-- Average: O(n).
+- Average: O(n/2).
