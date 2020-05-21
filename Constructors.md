@@ -47,6 +47,8 @@ BigInt constructor is pretty straightforward, we deep copy everything BigInt b h
 ## Move constructor:
 Move constructor is a way to copy something big B with a low cost, provided that you don't need B anymore.
 
+Find out more about move constructor [here](https://en.cppreference.com/w/cpp/language/move_constructor).
+
 I also wrote 2 move constructors,  one for std::string and one for BigInt.
 ### 1. Std::string move constructor
 ```C++
@@ -68,3 +70,12 @@ Suppose you have to read from some files 10000 numbers of 10000 digits.
 The first time you read a string out, you have to construct the string, then to construct a BigInt, if you don't have a move constructor, you would have to spend time deep copy the whole string into the BigInt. But thanks to the move constructor, you only need a constant amount of time to "copy" the string.
 
 Move constructor is a great way to save time and computing power, it only does a shallow copy, meaning it moves ownership of the resources from one object to another 
+
+### 2. BigInt move constructor
+```C++
+BigInt::BigInt(BigInt&& b) {
+    //std::cout << "Move constructor for BigInt called\n";
+    this->str=b.str;
+    this->sign=b.sign;
+}
+```
