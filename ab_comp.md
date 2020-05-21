@@ -1,3 +1,6 @@
+[HOME](https://github.com/tanghocle123/BigInt_v2/wiki) » [TECHNICAL DOCUMENTATION](https://github.com/tanghocle123/BigInt_v2/wiki/TECHNICAL-DOCUMENTATION) » Miscellaneous » ab_comp
+
+
 ```C++
 int ab_comp(const BigInt&, const BigInt&) const;
 ```
