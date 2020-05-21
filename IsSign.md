@@ -6,4 +6,5 @@ bool BigInt::IsSign(const BigInt& a,const BigInt& b,int c,int d) const {
 }
 ```
 is a subroutine in por_add, por_sub, addition and subtraction.
+
 It returns true if a.sign is c and b.sign is d, false if otherwise
