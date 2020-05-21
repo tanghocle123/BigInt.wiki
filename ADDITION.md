@@ -24,7 +24,7 @@ IsSign checks if a has a_sign and b has b_sign as their signs.
 
 minus() turns a positive number into a negative.
 
-add and subtract works by having |a| >= |b| in their input.
+add and subtract works by having a and b, |a| >= |b| in their input.
 
 Using the value returned by ab_comp, and the sign of the two numbers, we decide whether to use add() or subtract() as subroutine for operator +.
 
