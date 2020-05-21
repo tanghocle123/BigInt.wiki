@@ -45,5 +45,5 @@ Going from the most  significant to the least significant
     if a[i]>b[j] then |a| is larger than |b|
     if a[i]==b[j] then we cannot decide yet, keep traversing
 
-After traversing through all the digits, if we still couldn't decide yet, that means a's digits and b's digits (sequentially) are completely the same, therefore |a|==|b|
+After traversing through all the digits, if we still couldn't decide yet, that means a's digits and b's digits (sequentially) are completely the same, therefore |a| equals |b|
 ```
