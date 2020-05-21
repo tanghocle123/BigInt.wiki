@@ -3,3 +3,6 @@
 ```C++
 BigInt add(const BigInt& a,const BigInt& b) const;
 ```
+is a subroutine for addition, specifically operator +.
+
+It takes two BigInt a and b, with |a|>=|b|
