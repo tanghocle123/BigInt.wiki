@@ -1,7 +1,7 @@
 [HOME](https://github.com/tanghocle123/BigInt_v2/wiki) » [TECHNICAL DOCUMENTATION](https://github.com/tanghocle123/BigInt_v2/wiki/TECHNICAL-DOCUMENTATION) » Miscellaneous
 
 - [ab_comp](https://github.com/tanghocle123/BigInt_v2/wiki/ab_comp)
-- ab_comp2
+- [ab_comp2](https://github.com/tanghocle123/BigInt_v2/wiki/ab_comp2)
 - IsPos()
 - IsNeg()
 - IsSign()
