@@ -4,4 +4,6 @@
 - [ab_comp2](https://github.com/tanghocle123/BigInt_v2/wiki/ab_comp2)
 - [IsPos()](https://github.com/tanghocle123/BigInt_v2/wiki/IsPos)
 - [IsNeg()](https://github.com/tanghocle123/BigInt_v2/wiki/IsNeg)
-- IsSign()
+- [IsSign()](https://github.com/tanghocle123/BigInt_v2/wiki/IsSign)
+- plus
+- minus
