@@ -63,3 +63,8 @@ BigInt::BigInt(std::string && str2, int i) {
     }
 }
 ```
+Suppose you have to read from some files 10000 numbers of 10000 digits. 
+
+The first time you read a string out, you have to construct the string, then to construct a BigInt, if you don't have a move constructor, you would have to spend time deep copy the whole string into the BigInt.
+
+Move constructor is a great way to save time and computing power, it only does a shallow copy, meaning it moves ownership of the resources from one object to another 
