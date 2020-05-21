@@ -45,8 +45,8 @@ Figuring the starting point of c and d might take a little bit of knowledge on i
 
 if the code above is hard to follow, I have a pseudo-code version ( which is exactly like [ab_comp](https://github.com/tanghocle123/BigInt_v2/wiki/ab_comp))
 ```
-a[i] is c's digit , from the most significant to the least significant
-b[j] is d's digit, from the most  significant to the least significant
+c[i] is c's digit , from the most significant to the least significant
+d[j] is d's digit, from the most  significant to the least significant
 Going from the most  significant to the least significant
     if c[i]<d[j] then |c| is smaller than |d|
     if c[i]>d[j] then |c| is larger than |d|
