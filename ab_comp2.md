@@ -11,6 +11,7 @@ Similar to [ab_comp](https://github.com/tanghocle123/BigInt_v2/wiki/ab_comp), it
 
 It differs from [ab_comp](https://github.com/tanghocle123/BigInt_v2/wiki/ab_comp) because although it still returns the same values like ab_comp, it is actually comparing reversed string of a and b due to implementation details of this library's multiplication. That's why you'll see rbegin() instead of begin() like ab_comp inside of the implementation file of this function.
 
+It is recommended that you read this wiki before copying the code, since it only works on reversed string.
 
 It works by first comparing two bigint's length:
 ```C++
@@ -40,7 +41,9 @@ for(;it1!=it1_end && it2!=it2_end;++it1,++it2)
 }
 return 0;
 ```
-if the code above is hard to follow, I have a pseudo-code version(which is exactly like (ab_comp)[https://github.com/tanghocle123/BigInt_v2/wiki/ab_comp]
+Figuring the starting point of c and d might take a little bit of knowledge on iterators and a little bit of testing.
+
+if the code above is hard to follow, I have a pseudo-code version ( which is exactly like [ab_comp](https://github.com/tanghocle123/BigInt_v2/wiki/ab_comp))
 ```
 a[i] is c's digit , from the most significant to the least significant
 b[j] is d's digit, from the most  significant to the least significant
