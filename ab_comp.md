@@ -50,3 +50,8 @@ Going from the most  significant to the least significant
 
 After traversing through all the digits, if we still couldn't decide yet, that means a's digits and b's digits (sequentially) are completely the same, therefore |a| equals |b|
 ```
+
+Time complexity
+- Worst case: O(n), n is the length of a or b.
+- Best case: O(1).
+- Average: O(n).
