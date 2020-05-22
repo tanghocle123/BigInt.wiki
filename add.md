@@ -33,14 +33,15 @@ Now things don't work out nicely like this in the implementation file.
 
 We have a BigInt c of length (a.length+1), but what if c's real length is only (a.length).
 
-One way is to leave it be, and have a new data member realLength, then everytime we use c with another BigInt to calculate, we use their realLength to traverse through the digits.
+One way is to leave it be, and have a new data member realLength, then everytime we use c with another BigInt to calculate, we use their realLength to traverse through the digits. Printing c with be dealt with using std::cout with std::string_view::substr().
 
-Or we can produce c backwards, pop_back elements to c's real length then use std::reverse to reverse c. We don't have to worry about a new data member and we will have more free memory to use.
+Or we can produce c backwards, pop_back elements to c's real length then use std::reverse to reverse c. We don't have to worry about a new data member and we will have more free memory to use. Printing c with be dealt with using only std::cout
 
 
-We have to watch out how std::string's allocate and deallocate memory. 
+How std::string's allocate and deallocate memory. 
 - Std::string erases an element efficiently when the element is at the back of the string using pop_back() - O(1)
-- Std::string::erase to erase an element?? Not so efficient with O(n)
+- Std::string::erase to erase an element?? O(n)
 - std::reverse() to reverse a string? O(n/2)
+
 
 Add's implementation works exactly like that, producing c backwards and reversing c.
