@@ -40,3 +40,5 @@ We have to watch out how std::string's allocate and deallocate memory.
 - Std::string erases an element efficiently when the element is at the back of the string using pop_back() - O(1)
 - Std::string::erase to erase an element?? Not so efficient with O(n)
 - std::reverse() to reverse a string? O(n/2)
+
+Add's implementation works exactly like that, producing c backwards and reversing c.
