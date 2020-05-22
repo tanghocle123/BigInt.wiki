@@ -5,7 +5,7 @@ BigInt add(const BigInt& a,const BigInt& b) const;
 ```
 is a subroutine for addition, specifically operator +.
 
-It takes two BigInt a and b, with |a|>=|b| and returns a BigInt c, which is the sum of a and b.
+It takes two BigInt a and b, with |a|>=|b| and returns a BigInt c, which is the sum of |a| and |b|.
 
 First I'll introduce some members to the party, it isn't the most precise way to describe these variables, but they'll work for pseudo-code.
 - a[i] : a's digits, from the least significant to the most significant.
