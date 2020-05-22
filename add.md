@@ -30,7 +30,9 @@ Traversing through a's digit, b's digit, c's digit
 ```
 
 Now things don't work out nicely like this in the implementation file.
+
 We have a BigInt c of length (a.length+1), but what if c's real length is only (a.length).
+
 One way is to leave it be, and have a new data member realLength, then everytime we use c with another BigInt to calculate, we use their realLength to traverse through the digits.
 
 Or we can produce c backwards, pop_back elements to c's real length then use std::reverse to reverse c. We don't have to worry about a new data member and we will have more free memory to use.
