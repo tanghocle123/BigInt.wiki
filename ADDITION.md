@@ -24,7 +24,7 @@ BigInt operator +(const BigInt& b) const;
 
 [minus()](https://github.com/tanghocle123/BigInt_v2/wiki/Minus) turns a positive number into a negative.
 
-add and subtract works by having a and b, |a| >= |b| in their input.
+[add](https://github.com/tanghocle123/BigInt_v2/wiki/add) and subtract works by having a and b, |a| >= |b| in their input.
 
 Using the value returned by ab_comp, and the sign of the two numbers, we decide whether to use add(),subtract() or minus() as subroutines for operator +.
 
