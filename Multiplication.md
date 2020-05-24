@@ -20,4 +20,4 @@ I write many methods for multiplication:
 - length()
 - sim_mul
 
-The basic idea of multiplication is that we keep on dividing and conquering using karatsuba until we find that grade school multiplication is faster than karatsuba and use it.
+The basic idea of multiplication is that we keep on dividing and conquering using karatsuba until we find that grade school multiplication is faster than karatsuba and use the former.
