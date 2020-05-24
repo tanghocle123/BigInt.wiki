@@ -12,3 +12,5 @@ turns a negative BigInt into a positive BigInt.
 In case the BigInt is positive already, it will carry out the operation anyway.
 
 Users can use this method because I didn't overload the operator +
+
+Complexity : O(1)
