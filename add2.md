@@ -3,8 +3,8 @@
 ```C++
 BigInt add2(const BigInt& a,const BigInt& b, int64_t start1, int64_t end1, int64_t start2, int64_t end2) const;
 ```
-is a different version of add() for multiplication.
+is a different version of add() for multiplication and a subroutine of por_add
 
-Unlike add() (which reverses the string afterwards then return it), add2() take in 2 reversed strings, and return a reversed string.
+Unlike add() (which reverses the string afterwards then return it), add2() take in 2 reversed strings, and return a reversed string for por_add.
 
 That reversed string is then the input of multiply (which only accepts reversed strings and output reversed strings)
