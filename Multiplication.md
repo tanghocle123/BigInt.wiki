@@ -14,7 +14,7 @@ I write many methods for multiplication:
 - multiply
 - add2
 - subtract2
-- ab_comp2
+- [ab_comp2](https://github.com/tanghocle123/BigInt_v2/wiki/ab_comp2)
 - por_add
 - por_sub
 - length()
