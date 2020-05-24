@@ -19,3 +19,5 @@ I write many methods for multiplication:
 - por_sub
 - length()
 - sim_mul
+
+The basic idea of multiplication is that we keep on dividing and conquering using karatsuba until we find that grade school multiplication is faster than karatsuba and use it.
