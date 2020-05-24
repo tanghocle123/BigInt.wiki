@@ -12,8 +12,7 @@ Pseudo-code variables:
 - b[j]: b's digits, from the least significant to the most significant.
 - c[q] : c's digits, from the least significant to the most significant.
 - res : sum of it1 and it2 and carry
-- carry : to carry the more significant digit between the two digits in res (if res only has 1 digits, carry will be 0, else carry will be 1) to the next digit in c's digits
-
+- carry : to carry either 1 or 0 (if res is 9 or less, carry will be 0, else carry will be 1).
 Pseudo-code:
 ```
 c is a BigInt with length of (a.length+1)
