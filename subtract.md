@@ -30,3 +30,4 @@ Traversing through a's digit, b's digit, c's digit
         carry=0
     c[q]=res;
 ```
+subtract also reverses string afterwards like [add](https://github.com/tanghocle123/BigInt_v2/wiki/add)
