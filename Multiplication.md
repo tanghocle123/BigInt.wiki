@@ -20,4 +20,14 @@ I write many methods for multiplication:
 - length()
 - sim_mul
 
+ab_comp2 act just like ab_comp but on a range of a string.
+add2() and subtract2() act just like add() and subtract() but on a range of a string.
+por_add() and por_sub() act just like operator + and - but on a range of a string.
+sim_mul() is the grade school long multiplication.
+multiply uses the above methods as subroutines for Karatsuba and sim_mul()
+multiply_wrapper wraps around multiply to reverse the two input string (since I design every subroutine for multiply to accept backwards string, and output backwards string)
+Operator * then use ab_comp2, IsSign() to determine whether to use minus with multiply_wrapper or not.
+
 The basic idea of multiplication is that we keep on dividing and conquering using karatsuba until we find that grade school multiplication is faster than karatsuba and use the former.
+
+
