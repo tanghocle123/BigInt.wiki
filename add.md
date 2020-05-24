@@ -11,7 +11,7 @@ Pseudo-code variables:
 - a[i] : a's digits, from the least significant to the most significant.
 - b[j]: b's digits, from the least significant to the most significant.
 - c[q] : c's digits, from the least significant to the most significant.
-- res : sum of it1 and it2 and carry
+- res : sum of a[i] and b[j] and carry
 - carry : to carry either 1 or 0 (if res is 9 or less, carry will be 0, else carry will be 1).
 Pseudo-code:
 ```
