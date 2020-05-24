@@ -12,3 +12,5 @@ For (how I explain) major operations:
 For how each method in the class works:
 - You can search the wiki page on your right
 [[images/search_page.img]]
+
+- Or access the wiki page [Miscellaneous](https://github.com/tanghocle123/BigInt_v2/wiki/Miscellaneous)
