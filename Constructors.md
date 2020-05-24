@@ -2,10 +2,7 @@ Constructors are somewhat of a mess, but I will explain what constructors of Big
 
 ## Default constructor
 ```C++
-BigInt::BigInt() {
-    str="0";
-    sign=1;
-}
+BigInt::BigInt() : str("0"), sign(1) { }
 ```
 The default constructor sets the string to be "0", representing a zero.
 
@@ -15,17 +12,8 @@ And due to the library's sign convention that any number equal or larger than ze
 I wrote two copy constructors: one for std::string, and one for BigInt. Let's first look at the std::string one.
 ### 1. Std::string copy constructor
 ```C++
-BigInt::BigInt(std::string& str2,int i) {
-    str=str2;
-    if(i==-1)
-    {
-        sign=-1;
-    }
-    else 
-    {
-        sign=1;
-    }
-}
+BigInt::BigInt(const std::string& str2,int i) : str(str2), sign(i==-1 ? -1 : 1) { }
+
 ```
 The copy constructor does a deep copy of str2 to str, meaning the memory allocated to str2 and str1 is different.
 
@@ -38,10 +26,7 @@ else sign=1;
 ```
 ### 2. BigInt copy constructor
 ```C++
-BigInt::BigInt(const BigInt& b) {
-    this->str=b.str;
-    this->sign=b.sign;
-}
+BigInt::BigInt(const BigInt& b) : str(b.str), sign(b.sign) { }
 ```
 BigInt constructor is pretty straightforward, we deep copy everything BigInt b has to offer, including b.str and b.sign.
 ## Move constructor:
@@ -54,18 +39,7 @@ Find out more about move constructor [here](https://en.cppreference.com/w/cpp/la
 I also wrote 2 move constructors,  one for std::string and one for BigInt.
 ### 1. Std::string move constructor
 ```C++
-BigInt::BigInt(std::string && str2, int i) {
-    //std::cout << "Move constructor for strings called\n";
-    str=str2;
-    if(i==-1)
-    {
-        sign=-1;
-    }
-    else 
-    {
-        sign=1;
-    }
-}
+BigInt::BigInt(std::string && str2, int i) : str(std::move(str2)), sign(i==-1 ? -1 : 1) { }
 ```
 Suppose you have to read from some files 10000 numbers of 10000 digits. 
 
@@ -75,9 +49,5 @@ Move constructor is a great way to save time and computing power, it only does a
 
 ### 2. BigInt move constructor
 ```C++
-BigInt::BigInt(BigInt&& b) {
-    //std::cout << "Move constructor for BigInt called\n";
-    this->str=b.str;
-    this->sign=b.sign;
-}
+BigInt::BigInt(BigInt&& b) : str(std::move(b.str)), sign(b.sign) { }
 ```
