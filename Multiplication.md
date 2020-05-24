@@ -15,8 +15,8 @@ I write many methods for multiplication:
 - [add2](https://github.com/tanghocle123/BigInt_v2/wiki/add2)
 - [subtract2](https://github.com/tanghocle123/BigInt_v2/wiki/subtract2)
 - [ab_comp2](https://github.com/tanghocle123/BigInt_v2/wiki/ab_comp2)
-- por_add
-- por_sub
+- [por_add](https://github.com/tanghocle123/BigInt_v2/wiki/por_add)
+- [por_sub](https://github.com/tanghocle123/BigInt_v2/wiki/por_sub)
 - length()
 - sim_mul
 
