@@ -1,8 +1,5 @@
 [HOME](https://github.com/tanghocle123/BigInt_v2/wiki) » [TECHNICAL DOCUMENTATION](https://github.com/tanghocle123/BigInt_v2/wiki/TECHNICAL-DOCUMENTATION) » ADDITION
 
-
-Addition is easy (compared to multiplication) so the wiki wouldn't be very long.
-
 I write 6 methods for addition.
 ```C++
 int ab_comp(const BigInt&, const BigInt&) const;
@@ -11,7 +8,6 @@ BigInt& minus();
 BigInt add(const BigInt& a,const BigInt& b) const;
 BigInt subtract(const BigInt &a, const BigInt &b) const;
 BigInt operator +(const BigInt& b) const;
-
 ```
 
 [ab_comp](https://github.com/tanghocle123/BigInt_v2/wiki/ab_comp) compares the absolute values of two BigInt a and b, then return 
@@ -24,7 +20,7 @@ BigInt operator +(const BigInt& b) const;
 
 [minus()](https://github.com/tanghocle123/BigInt_v2/wiki/Minus) turns a positive number into a negative.
 
-[add](https://github.com/tanghocle123/BigInt_v2/wiki/add) and subtract works by having a and b, |a| >= |b| in their input.
+[add](https://github.com/tanghocle123/BigInt_v2/wiki/add) and [subtract](https://github.com/tanghocle123/BigInt_v2/wiki/subtract) works by having a and b, |a| >= |b| in their input and return sum of |a| and |b|, or difference of |a| and |b|.
 
 Using the value returned by ab_comp, and the sign of the two numbers, we decide whether to use add(),subtract() or minus() as subroutines for operator +.
 
