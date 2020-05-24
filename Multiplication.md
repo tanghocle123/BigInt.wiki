@@ -18,7 +18,7 @@ I write many methods for multiplication:
 - [por_add](https://github.com/tanghocle123/BigInt_v2/wiki/por_add)
 - [por_sub](https://github.com/tanghocle123/BigInt_v2/wiki/por_sub)
 - length()
-- sim_mul
+- [sim_mul](https://github.com/tanghocle123/BigInt_v2/wiki/sim_mul)
 
 ab_comp2 act just like ab_comp but on a range of a string.
 
