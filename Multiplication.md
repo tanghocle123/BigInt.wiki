@@ -8,7 +8,8 @@ Because:
 - Karatsuba requires substring of the original string to calculate but creating substring is extremely expensive with std::string, and since Karatsuba is a recursive algorithm, we just cannot rely on std::string_view::substr with O(1) to do this.
 
 I write many methods for multiplication:
-- minus()
+- [IsSign()](https://github.com/tanghocle123/BigInt_v2/wiki/IsSign)
+- [minus()](https://github.com/tanghocle123/BigInt_v2/wiki/Minus)
 - multiply_wrapper()
 - multiply
 - add2
