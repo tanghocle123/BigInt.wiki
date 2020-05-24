@@ -13,7 +13,7 @@ I write many methods for multiplication:
 - multiply_wrapper()
 - multiply
 - [add2](https://github.com/tanghocle123/BigInt_v2/wiki/add2)
-- subtract2
+- [subtract2](https://github.com/tanghocle123/BigInt_v2/wiki/subtract2)
 - [ab_comp2](https://github.com/tanghocle123/BigInt_v2/wiki/ab_comp2)
 - por_add
 - por_sub
