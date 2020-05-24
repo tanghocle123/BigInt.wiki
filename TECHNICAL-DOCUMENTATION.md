@@ -10,7 +10,8 @@ For (how I explain) major operations:
 - MULTIPLICATION
 
 For how each method in the class works:
-- You can search the wiki page on your right
-[[images/search_page.img]]
+- Access the wiki page [Miscellaneous](https://github.com/tanghocle123/BigInt_v2/wiki/Miscellaneous), which acts like a list for all the methods in the class.
 
-- Or access the wiki page [Miscellaneous](https://github.com/tanghocle123/BigInt_v2/wiki/Miscellaneous)
+- Or you can search the wiki page on your right
+
+[[images/search_page.img]]
